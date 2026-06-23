@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flowers For You ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:#1e1e1e;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    font-family:Consolas, monospace;
+    color:white;
+}
+
+h1{
+    margin-bottom:30px;
+}
+
+.flowers{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.flower{
+    font-size:60px;
+    cursor:pointer;
+    transition:transform .3s;
+}
+
+.flower:hover{
+    transform:scale(1.2);
+}
+
+.message{
+    margin-top:30px;
+    background:#252526;
+    padding:20px;
+    border-radius:10px;
+    min-width:300px;
+    text-align:center;
+    font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>💐 Pick a Flower 💐</h1>
+
+<div class="flowers">
+    <div class="flower" onclick="showMessage(0)">🌹</div>
+    <div class="flower" onclick="showMessage(1)">🌷</div>
+    <div class="flower" onclick="showMessage(2)">🌻</div>
+    <div class="flower" onclick="showMessage(3)">🌸</div>
+    <div class="flower" onclick="showMessage(4)">🪻</div>
+    <div class="flower" onclick="showMessage(5)">💐</div>
+</div>
+
+<div class="message" id="message">
+    Click a flower ❤️
+</div>
+
+<script>
+const messages = [
+    "You make my days brighter. ❤️",
+    "My favorite notification is you. 🌷",
+    "Thank you for being you. 🌹",
+    "You're my answered prayer. 🌸",
+    "Life is better with you. 🪻",
+    "I love you more every day. 💐"
+];
+
+function showMessage(index){
+    document.getElementById("message").innerText = messages[index];
+}
+</script>
+
+</body>
+</html>
